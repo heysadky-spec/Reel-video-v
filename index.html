@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reel Style Landing Page</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: Arial, sans-serif;
+      background:#000;
+      overflow-y: scroll;
+      height: 100vh;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 0;
+    }
+    .reel {
+      position: relative;
+      width: 90%;
+      max-width: 400px;
+      height: 700px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255,255,255,0.1);
+    }
+    .reel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255,255,255,0.7);
+      border-radius: 50%;
+      padding: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .play-btn:hover {
+      background: rgba(255,255,255,1);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .play-btn::before {
+      content: '';
+      display: block;
+      width: 0;
+      height: 0;
+      border-left: 20px solid black;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+      margin-left: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Reel 1 -->
+    <div class="reel">
+      <img src="https://imagecdn.live/images/webp/22065ebd-c15d-4ed4-b190-45116789924c.webp" alt="Reel 1">
+      <div class="play-btn" onclick="redirect()"></div>
+    </div>
+
+    <!-- Reel 2 -->
+    <div class="reel">
+      <img src="https://imagecdn.live/images/webp/a5da8c27-f427-41c7-99ed-3c27a66cf941.webp" alt="Reel 2">
+      <div class="play-btn" onclick="redirect()"></div>
+    </div>
+
+    <!-- Reel 3 -->
+    <div class="reel">
+      <img src="https://imagecdn.live/images/webp/e3f475ce-21bc-41a2-83ef-0c2a9f88c971.webp" alt="Reel 3">
+      <div class="play-btn" onclick="redirect()"></div>
+    </div>
+
+    <!-- Reel 4 -->
+    <div class="reel">
+      <img src="https://imagecdn.live/images/webp/7f394dff-983a-4082-97fb-4fd1a716cd92.webp" alt="Reel 4">
+      <div class="play-btn" onclick="redirect()"></div>
+    </div>
+
+    <!-- Reel 5 -->
+    <div class="reel">
+      <img src="https://imagecdn.live/images/webp/c05ef875-7d97-4b69-b980-0a94c9afc471.webp" alt="Reel 5">
+      <div class="play-btn" onclick="redirect()"></div>
+    </div>
+
+  </div>
+
+  <script>
+    function redirect() {
+      window.location.href = "https://consumeairlinercalligraphy.com/rkps19g65?key=8484139d43d49a259e819e9058d6690f";
+    }
+  </script>
+</body>
+</html>
